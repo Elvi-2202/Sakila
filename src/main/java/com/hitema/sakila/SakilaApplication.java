@@ -24,6 +24,7 @@ public class SakilaApplication implements CommandLineRunner {
 	public void run(String @NonNull ... args) throws Exception {
 		log.info("Application Sakila started at : {}", getServerStartTime().getStartUpTime());
 		log.info("Check services : http://localhost:9091/sakila");
+		log.info("http://localhost:9091/sakila/swagger-ui/index.html");
 	}
 
 	@Bean
